@@ -22,8 +22,8 @@ We have the budget to manually label only ![f4] of ![f5] products, where ![f6] a
 Products are organized in categories that make up a taxonomy $$T$$. More formally, a taxonomy is a tree, where leaves stand 
 for products and inner nodes are product categories.
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{Y}$$
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{X}$$
+[f1]: https://latex.codecogs.com/svg.latex?\mathcal{Y}
+[f2]: https://latex.codecogs.com/svg.latex?\mathcal{X}
 [f3]: https://latex.codecogs.com/svg.latex?f:\mathcal{X}\to\mathcal{Y}
 [f4]: https://latex.codecogs.com/svg.latex?n
 [f5]: https://latex.codecogs.com/svg.latex?m
