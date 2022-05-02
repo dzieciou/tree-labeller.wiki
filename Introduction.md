@@ -27,5 +27,5 @@ for products and inner nodes are product categories.
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=$$f:\mathcal{X}\to\mathcal{Y}$$
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=$$n$$
 [f5]: http://chart.apis.google.com/chart?cht=tx&chl=$$m$$
-[f6]: http://chart.apis.google.com/chart?cht=tx&chl=$$m=\vert\mathcal{X}\vert$$
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=m=\vert\mathcal{X}\vert
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=$$n\llm$$
