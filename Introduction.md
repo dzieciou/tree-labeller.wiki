@@ -17,7 +17,7 @@ Obviously, we have bent reality a bit by assuming that:
 * each product can be found only in one department (otherwise that would be [multi-label classification](https://en.wikipedia.org/wiki/Multi-label_classification)), 
 * and all products can be found in a considered grocery store.
 
-We have the budget to manually label only $$n$$ of $$m$$ products, where $$m=\vert\mathcal{X}\vert$$ and $$n \ll m$$. 
+We have the budget to manually label only ![f4] of ![f5] products, where ![f6] and ![f7] . 
 
 Products are organized in categories that make up a taxonomy $$T$$. More formally, a taxonomy is a tree, where leaves stand 
 for products and inner nodes are product categories.
@@ -25,3 +25,7 @@ for products and inner nodes are product categories.
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{Y}$$
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{X}$$
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=$$f:\mathcal{X}\to\mathcal{Y}$$
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=$$n$$
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=$$m$$
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=$$m=\vert\mathcal{X}\vert$$
+[f7]: http://chart.apis.google.com/chart?cht=tx&chl=$$n\llm$$
