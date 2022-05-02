@@ -10,17 +10,18 @@ So how do you choose products for manual labeling? And how do you infer automate
 Formalizing problem
 -------------------
 
-If ![f1] is a set of classes (labels or shop departments in our example), and ![f2] is a space of all possible products and product groups, then our goal is to find a classifier function $$f: \mathcal{X} \to \mathcal{Y}$$. This sounds like a [multiclass classification](https://en.wikipedia.org/wiki/Multiclass_classification) problem, although we are not necessarily going to use machine learning to solve it. 
+If ![f1] is a set of classes (labels or shop departments in our example), and ![f2] is a space of all possible products and product groups, then our goal is to find a classifier function ![f3]. This sounds like a [multiclass classification](https://en.wikipedia.org/wiki/Multiclass_classification) problem, although we are not necessarily going to use machine learning to solve it. 
 
-Obviously, we have bent reality a bit assuming that:
+Obviously, we have bent reality a bit by assuming that:
 
 * each product can be found only in one department (otherwise that would be [multi-label classification](https://en.wikipedia.org/wiki/Multi-label_classification)), 
 * and all products can be found in a considered grocery store.
 
 We have the budget to manually label only $$n$$ of $$m$$ products, where $$m=\vert\mathcal{X}\vert$$ and $$n \ll m$$. 
 
-Products are organized in categories that make up a taxonomy $$T$$. More formally, a taxonomy, is a tree, where leaves stand 
+Products are organized in categories that make up a taxonomy $$T$$. More formally, a taxonomy is a tree, where leaves stand 
 for products and inner nodes are product categories.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{Y}$$
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{X}$$
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=$$f: \mathcal{X} \to \mathcal{Y}$$
