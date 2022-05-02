@@ -10,7 +10,7 @@ So how do you choose products for manual labeling? And how do you infer automate
 Formalizing problem
 -------------------
 
-If [f1] is a set of classes (labels or shop departments in our example), and $$\mathcal{X}$$ is a space of all possible products and product groups, then our goal is to find a classifier function $$f: \mathcal{X} \to \mathcal{Y}$$. This sounds like a [multiclass classification](https://en.wikipedia.org/wiki/Multiclass_classification) problem, although we are not necessarily going to use machine learning to solve it. 
+If ![f1] is a set of classes (labels or shop departments in our example), and $$\mathcal{X}$$ is a space of all possible products and product groups, then our goal is to find a classifier function $$f: \mathcal{X} \to \mathcal{Y}$$. This sounds like a [multiclass classification](https://en.wikipedia.org/wiki/Multiclass_classification) problem, although we are not necessarily going to use machine learning to solve it. 
 
 Obviously, we have bent reality a bit assuming that:
 
