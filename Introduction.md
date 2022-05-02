@@ -28,4 +28,4 @@ for products and inner nodes are product categories.
 [f4]: https://latex.codecogs.com/svg.latex?n
 [f5]: https://latex.codecogs.com/svg.latex?m
 [f6]: https://latex.codecogs.com/svg.latex?m=\vert\mathcal{X}\vert
-[f7]: "https://latex.codecogs.com/svg.latex?n\ll m"
+[f7]: https://latex.codecogs.com/svg.latex?n%20\ll%20m
