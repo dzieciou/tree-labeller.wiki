@@ -24,8 +24,8 @@ for products and inner nodes are product categories.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{Y}$$
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=$$\mathcal{X}$$
-[f3]: http://chart.apis.google.com/chart?cht=tx&chl=$$f:\mathcal{X}\to\mathcal{Y}$$
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=$$n$$
-[f5]: http://chart.apis.google.com/chart?cht=tx&chl=$$m$$
+[f3]: https://latex.codecogs.com/svg.latex?f:\mathcal{X}\to\mathcal{Y}
+[f4]: https://latex.codecogs.com/svg.latex?n
+[f5]: https://latex.codecogs.com/svg.latex?m
 [f6]: https://latex.codecogs.com/svg.latex?m=\vert\mathcal{X}\vert
-[f7]: http://chart.apis.google.com/chart?cht=tx&chl=$$n\llm$$
+[f7]: https://latex.codecogs.com/svg.latex?n\llm
