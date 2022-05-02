@@ -19,7 +19,7 @@ Obviously, we have bent reality a bit by assuming that:
 
 We have the budget to manually label only ![f4] of ![f5] products, where ![f6] and ![f7] . 
 
-Products are organized in categories that make up a taxonomy $$T$$. More formally, a taxonomy is a tree, where leaves stand 
+Products are organized in categories that make up a taxonomy ![f8]. More formally, a taxonomy is a tree, where leaves stand 
 for products and inner nodes are product categories.
 
 [f1]: https://latex.codecogs.com/svg.latex?\mathcal{Y}
@@ -29,3 +29,4 @@ for products and inner nodes are product categories.
 [f5]: https://latex.codecogs.com/svg.latex?m
 [f6]: https://latex.codecogs.com/svg.latex?m=\vert\mathcal{X}\vert
 [f7]: https://latex.codecogs.com/svg.latex?n%20\ll%20m
+[f8]: https://latex.codecogs.com/svg.latex?T
